@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Discovery</title>
+    <link rel="stylesheet" href="cto.css">
+</head>
+<body>
+<header>
+    <div class="site-identity">
+        <h1>CineWorld</h1>
+        <p class="protection-note">All content © 2026 CineWorld. All rights reserved.</p>
+    </div>
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Films</a></li>
+            <li><a href="#">Lists</a></li>
+            <li><a href="#">Sign In</a></li>
+            <li><a href="#">Create Account</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section class="hero">
+        <h2>Explore Movies You'll Love</h2>
+        <p>Discover new favorites based on your interests.</p>
+    </section>
+    <section id="genres" class="genres-section">
+        <h2>Browse Categories</h2>
+        <div class="genre-grid">
+            <article class="genre-card">
+                <img src="https://placehold.co/300x200/3498db/white?text=New+Arrivals" alt="New Arrivals" class="card-image">
+                <div class="card-content">
+                    <h3>New Arrivals</h3>
+                    <p>Fresh from the cinema. Don't miss the latest hits.</p>
+                </div>
+            </article>
+            <article class="genre-card">
+                <img src="https://placehold.co/300x200/2c3e50/white?text=Horror" alt="Horror" class="card-image">
+                <div class="card-content">
+                    <h3>Horror</h3>
+                    <p>Spooky and thrilling movies that keep you up at night.</p>
+                </div>
+            </article>
+            <article class="genre-card">
+                <img src="https://placehold.co/300x200/e74c3c/white?text=Action" alt="Action" class="card-image">
+                <div class="card-content">
+                    <h3>Action</h3>
+                    <p>High energy, explosions, and adrenaline pumping battles.</p>
+                </div>
+            </article>
+            <article class="genre-card">
+                <img src="https://placehold.co/300x200/f1c40f/black?text=Comedy" alt="Comedy" class="card-image">
+                <div class="card-content">
+                    <h3>Comedy</h3>
+                    <p>Laugh out loud moments to brighten your day.</p>
+                </div>
+            </article>
+            <article class="genre-card">
+                <img src="https://placehold.co/300x200/9b59b6/white?text=Drama" alt="Drama" class="card-image">
+                <div class="card-content">
+                    <h3>Drama</h3>
+                    <p>Deep emotional stories and character development.</p>
+                </div>
+            </article>
+
+        </div>
+    </section>
+    <section id="contact" class="contact-section">
+        <h2>Stay Updated</h2>
+        <p>Sign up to receive the latest movie news.</p>
+        <form id="signup-form">
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+                <small id="name-error" class="error-msg"></small>
+            </div>
+            <div class="form-group">
+                <label for="age">Age:</label>
+                <input type="number" id="age" placeholder="e.g., 25" required>
+                <small id="age-error" class="error-msg"></small>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="text" id="email" placeholder="email@example.com" required>
+                <small id="email-error" class="error-msg"></small>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number:</label>
+                <input type="text" id="phone" placeholder="123-456-7890" required>
+                <small id="phone-error" class="error-msg"></small>
+            </div>
+            <button type="submit" class="btn">Sign Up</button>
+        </form>
+        <p id="success-msg" class="success-msg"></p>
+    </section>
+</main>
+<footer>
+    <p>&copy; <span id="year"></span> CineWorld Website. Property of the owners.</p>
+</footer>
+<script src="cto.js"></script>
+
+</body>
+</html>
